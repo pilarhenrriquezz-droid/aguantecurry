@@ -1,0 +1,109 @@
+img{
+display: block;
+  margin-left: auto;
+  margin-right: auto;
+  justify-content: center;
+
+}
+body{
+     font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #6e7c89;
+  text-align: center;
+ border-top: 2px
+ 
+ }
+ 
+ h2 {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #22517f;
+  text-align: center;
+  color: white;
+  }
+ header{ 
+  font-size: 40px;
+   font-weight: 900;
+ letter-spacing: 23px;
+  text-align: center;
+color: white;
+background: #0f1259;
+background: linear-gradient(90deg, rgba(15, 18, 89, 1) 0%, rgba(87, 136, 199, 1) 50%, rgba(57, 26, 161, 1) 100%);
+ width: 100%;
+  margin: 0 auto;
+  height: 80px;
+  padding:0px;
+ }
+ h1{
+   font-size: 40px;
+   font-weight: 800;
+ letter-spacing: 23px;
+  text-align: center;  
+ }
+header p {
+   font-size: 18px;
+  font-weight: 300;
+   letter-spacing: 23px;
+ }
+ .texto {
+ font-family: Georgia, serif;
+  font-weight: 50;
+  text-align: justify;
+  text-indent: 40px;
+   letter-spacing: 1px;
+ line-height: 1;
+  padding: 20px;
+ max-width: 1000px;
+  margin: auto;
+ }
+ div{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+ font: size 20px;
+ }
+ p section{
+    font-size: 40px;
+    font-weight: 300px;
+ word-spacing: 5px;
+ text-indent: 40px;
+ }
+ footer{
+    width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  padding: 0px;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background: #0f1259;
+background: linear-gradient(90deg, rgba(15, 18, 89, 1) 0%, rgba(87, 136, 199, 1) 50%, rgba(57, 26, 161, 1) 100%);
+}
+a{
+    color: black;
+    background-color: #464892;
+    width: 20px;
+    height: 20px;
+    font-size: large;
+   margin-right:55px;
+}
+ .fotoo{
+    display: flex;
+height: 300px;
+width: 300px;
+margin-left: 300px ;
+ }
+ .caja{
+   width: 250px;
+  height: 150px;
+  border: 2px solid black;
+  padding: 10px;
+  overflow: auto;
+  font-family: Arial, sans-serif;
+ }
+ .contenido{
+  display: flex; 
+  gap: 3px;
+   display: flex;
+  justify-content: center;
+  align-items: center;          
+  margin: 0;
+ }
